@@ -7,6 +7,10 @@
 
 A Model Context Protocol (MCP) server for interfacing with Arbitrum Nitro nodes and chains in natural language. Monitor chain health, batch posting, assertions, and gas prices across all Arbitrum networks including core chains (Arbitrum One, Nova) and Orbit chains.
 
+<a href="https://glama.ai/mcp/servers/@dewanshparashar/arbitrum-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@dewanshparashar/arbitrum-mcp/badge" alt="Arbitrum Server MCP server" />
+</a>
+
 ## Demo
 
 ![Arbitrum MCP Server in Action](./docs/arbitrum-mcp-screenshot.png)
